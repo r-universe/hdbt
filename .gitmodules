@@ -5,3 +5,6 @@
 [submodule "MAIHDA"]
 	path = MAIHDA
 	url = https://github.com/hdbt/maihda
+[submodule "metrodag"]
+	path = metrodag
+	url = https://github.com/hdbt/metrodag
